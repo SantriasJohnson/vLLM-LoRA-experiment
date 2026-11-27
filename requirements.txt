@@ -1,0 +1,7 @@
+transformers
+peft
+datasets
+accelerate
+pandas
+scikit-learn
+openai
